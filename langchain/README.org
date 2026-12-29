@@ -1,0 +1,38 @@
+* LangChain
+
+** Requirements
+
+- devenv
+- direnv
+
+** Setup
+
+Start Ollama in one terminal:
+
+#+begin_src sh
+ollama serve
+#+end_src
+
+In another terminal, download the following model:
+
+#+begin_src sh
+ollama pull qwen2.5:3b
+#+end_src
+
+Install the Python dependencies:
+
+#+begin_src sh
+uv lock
+uv sync
+#+end_src
+
+** Running
+
+#+begin_src sh
+uv run python agent.py
+#+end_src
+
+** References
+
+- LangChain's Quickstart:
+  https://docs.langchain.com/oss/python/langchain/quickstart#ollama
